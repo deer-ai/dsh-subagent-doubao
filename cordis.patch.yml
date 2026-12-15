@@ -1,0 +1,19 @@
+# Register the Doubao subagent provider and its delegation tool without
+# changing the profile's default model. Doubao keeps its own CLI login; no
+# DSH credential is created.
+- insert:
+    - id: subagent-doubao
+      name: '@deer-ai/dsh-subagent-doubao'
+      config:
+        # command: <absolute path to the native doubao executable>
+        #   default: this machine's CLI install (doubao_cli/app/current)
+        model: person-deepseek-v4-1-flash-261017
+        effort: xhigh
+        # permissionMode: bypass_permissions
+        #   (bypass_permissions | auto-approve | deny)
+    - id: tool-subagent-doubao
+      name: '@deepseek-ai/dsh-tool-subagent'
+      config:
+        provider: doubao
+        toolName: subagent_doubao
+        maxDepth: provider-managed

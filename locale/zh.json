@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Doubao 子智能体",
+    "description": "通过 Doubao CLI 的 ACP 接口委派单个自包含任务，复用本机登录与模型列表，无需单独认证。"
+  }
+}

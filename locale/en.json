@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Doubao Subagent",
+    "description": "Delegate one self-contained task to the locally signed-in Doubao CLI over its ACP interface, reusing its model list without a separate login."
+  }
+}

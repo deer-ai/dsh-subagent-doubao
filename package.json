@@ -1,0 +1,59 @@
+{
+  "name": "@deer-ai/dsh-subagent-doubao",
+  "displayName": "Doubao Subagent",
+  "description": "One-shot Doubao subagent provider over the official ACP interface: delegates one self-contained task to the locally signed-in Doubao CLI and returns only the final answer.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deer-ai/dsh-subagent-doubao.git"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-bundle",
+    "doubao",
+    "subagent",
+    "acp"
+  ],
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "lib",
+    "locale",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "icon": "./icon.svg",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "dependencies": {
+    "@deepseek-ai/dsh-brand": "0.3.0-rc.2",
+    "@deepseek-ai/dsh-sdk-protocol": "0.3.0-rc.2",
+    "@deepseek-ai/schemastery": "~3.20.0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": ">=4.0.0 <5.0.0",
+    "@deepseek-ai/dsh-error": "0.3.0-rc.2",
+    "@deepseek-ai/dsh-llm": "0.3.0-rc.2",
+    "@deepseek-ai/dsh-session": "0.3.0-rc.2",
+    "@deepseek-ai/dsh-subagent": "0.3.0-rc.2",
+    "@deepseek-ai/dsh-subprocess": "0.3.0-rc.2",
+    "@deepseek-ai/dsh-timeout": "0.3.0-rc.2"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
